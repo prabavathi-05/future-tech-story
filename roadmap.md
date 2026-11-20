@@ -1,0 +1,3 @@
+- [ ] Build the student portfolio with responsive sections, working links, editable details, and contact action.
+- [ ] Use PRABAVATHI M as the displayed portfolio name.
+- [ ] Verify the mobile/desktop preview, project tests, and latest build status; then commit the changes.
